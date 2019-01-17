@@ -24,13 +24,14 @@ This extension provides a blackbox file redefining stringFormat methods used in 
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When you want to enable Dataflow analysis for a JEE application with AIP 8.3.3 to 8.3.8.    
+When you want to enable Dataflow analysis for a JEE application with AIP 8.3.3 to 8.3.9.    
+Fix is planned in AIp 8.3.10 (for internal CAST users, watch issue SCRAIP-34099).
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 till 8.3.8.     
-Starting from 8.3.9 (TBC) this extension should not be used anymore.    
+This extension is compatible with all AIP versions from 8.3.3 till 8.3.9.     
+Starting from 8.3.10 (TBC) this extension should not be used anymore (configuration fixed in AIP predefined methods).    
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -96,7 +97,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- Will be fixed in 8.3.9 (to be confirmed)
+- Will be fixed in 8.3.10 (to be confirmed)
 
 ## Release Notes
 
