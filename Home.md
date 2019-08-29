@@ -30,8 +30,8 @@ Fix is planned in AIp 8.3.10 (for internal CAST users, watch issue SCRAIP-34099)
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 till 8.3.9.     
-Starting from 8.3.10 (TBC) this extension should not be used anymore (configuration fixed in AIP predefined methods).    
+This extension is compatible with all AIP versions from 8.3.3 till 8.3.14.     
+**Starting from 8.3.15** this extension should not be used anymore (configuration fixed in AIP predefined methods).    
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -97,7 +97,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- Will be fixed in 8.3.10 (to be confirmed)
+- The wrong tagging has been fixed in 8.3.15 (do not install this extension any more)     
 
 ## Release Notes
 
